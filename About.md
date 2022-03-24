@@ -2,4 +2,4 @@ Photoe is an easy-to-use photo editing software that works in the browsers. With
 
 Photoe is a fully-fledged photo editor - you can find out more about its features in the Features section.
 
-The software has been built using React and Node.JS, with the help of libraries including Toast Image SDK (for the editing capabilities), Download.JS (for downloading the images to the PC), Bootstrap (for UI elements), and more. 
+The software has been built using React and Node.JS, with the help of libraries including Toast Image SDK (for the editing capabilities), Download.JS (for downloading the images to the PC), and Bootstrap (for UI elements).
