@@ -1,1 +1,1 @@
-Welcome to the Photoe wiki!
+Welcome to the Wiki of Photoe - an easy online image editor created with React and Toast SDK.
